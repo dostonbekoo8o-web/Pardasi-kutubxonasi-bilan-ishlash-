@@ -1,0 +1,1 @@
+# Pardasi-kutubxonasi-bilan-ishlash-
